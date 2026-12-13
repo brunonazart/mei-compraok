@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mei.compraok.com.br/sitemap.xml
